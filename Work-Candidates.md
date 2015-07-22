@@ -30,6 +30,9 @@
 * ##Core functionality - problems
 * Integration / dependency of inotify, as well as absence of installation validation, appears to have issues - https://github.com/xybu/onedrive-d/issues/155,  https://github.com/xybu/onedrive-d/issues/164, https://github.com/xybu/onedrive-d/issues/127
 
+* ##Installer - problems
+* User encountered a situation where database became locked - https://github.com/xybu/onedrive-d/issues/149
+
 ##Not yet triaged:
 * 3rd party docs referencing other (similar) repo name - https://github.com/xybu/onedrive-d/issues/169
 * https://github.com/xybu/onedrive-d/issues/168
